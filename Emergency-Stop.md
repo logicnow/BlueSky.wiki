@@ -1,0 +1,4 @@
+A good example of why you might need this is a rogue employee.
+When an employee gives notice (or is about to be fired), you know the termination date, and you want to revoke access: contact Mac-MSP. We will remove their secure keys from BlueSky Admin. Optionally we can roll the server keys as well. This will require new installer and admin apps but those are easy for us to generate. You would simply need to update the installer in your Munki repo and update the Remote Support app you use. Your existing admin keys continue to work.
+But if an employee disappears and you have no idea what is going on with them, you don’t have to wait for us. Clicking Emergency Stop removes the keys on the server that allow new client and admin installs and all admin connections (client computers remain connected). Just like above, Mac-MSP will regenerate your installers and admin apps.
+This prevents the rogue user from getting in to your server and from generating new admin keys.
