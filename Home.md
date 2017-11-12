@@ -1,7 +1,5 @@
 Welcome to the BlueSky wiki!
 
-NOTE: the former [BlueSky Admin Guide](https://docs.mac-msp.com/bluesky-admin-guide) will be ported here.  Will need to add a setup section.
-
 BlueSky establishes and maintains an SSH tunnel initiated by your client’s computer to a BlueSky server. That server is hosted by you.
 
 The tunnel allows two connections to come back to the computer from the server: SSH and VNC. The SSH and VNC services on the computer are the ones provided by the Sharing.prefpane.
