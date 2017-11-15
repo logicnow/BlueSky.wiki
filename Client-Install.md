@@ -1,6 +1,9 @@
-To install, clone the Client folder of the git repo to a workstation in the folder /var/bluesky.
-Rsync the contents of the server's /usr/local/bin/client-files on top of the workstation's /var/bluesky.
-Then run `sudo /var/bluesky/helper.sh` and it will take care of setting permissions and getting launchd in place.
+To install:
+1 clone the Client folder of the git repo to a workstation in the folder /var/bluesky.
+
+2 rsync the contents of the server's /usr/local/bin/client-files on top of the workstation's /var/bluesky.
+
+3 run `sudo /var/bluesky/helper.sh` and it will take care of setting permissions and getting launchd in place.
 
 Optionally you can package the files from the first two steps and then trigger helper.sh with a postinstall script.  This would allow for easy deployment with the method of your choice.
 
