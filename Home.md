@@ -1,5 +1,9 @@
 Welcome to the BlueSky wiki!
 
+**NOTE: SolarWinds does not provide technical support for this product.**
+
+(Initial instructions are here.)[https://github.com/logicnow/BlueSky/wiki/Getting-Started]
+
 BlueSky establishes and maintains an SSH tunnel initiated by your client’s computer to a BlueSky server. That server is hosted by you.
 
 The tunnel allows two connections to come back to the computer from the server: SSH and VNC. The SSH and VNC services on the computer are the ones provided by the Sharing.prefpane.
