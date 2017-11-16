@@ -11,5 +11,5 @@ Copy the Admin Tools folder from the git repo to a Mac of your choice.  This is 
 
 The three apps are:
 - [BlueSky Admin Setup](https://github.com/logicnow/BlueSky/wiki/Admin-Setup) - sets up the SSH keys so that computer can connect through the server
-- BlueSky Admin Connect - is opened by "bluesky://" URLs in the dashboard to initiate connections through the server to clients
+- [BlueSky Admin Connect](https://github.com/logicnow/BlueSky/wiki/Admin-Connect) - is opened by "bluesky://" URLs in the dashboard to initiate connections through the server to clients
 - Temporary App - if you need to connect to a Mac that does not have the client installed, send them this app and ask them to open it.  Not as convenient as some commercially available solutions but works in a pinch.
