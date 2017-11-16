@@ -14,7 +14,7 @@ Since each BlueSky server is setup with unique keys, there is absolutely no chan
 
 Protection from rogue admins is a concern, so protect your web admin password and the the admin apps downloads.  (Read more about Emergency Stop for what to do if admin level access is compromised.)  You will also receive an email from the server any time a new admin key is added to the system.
 
-Take a look at /Library/Mac-MSP/BlueSky/.ssh/wrapper.sh on one of your client computers.  These are the only commands that can be run on the client from the server without authentication.  Both are trying to read the serial number of the computer for confirmation of its identification.
+Take a look at `/var/bluesky/.ssh/wrapper.sh` on one of your client computers.  These are the only commands that can be run on the client from the server without authentication.  Both are trying to read the serial number of the computer for confirmation of its identification.
 
 It is worth noting that the client workstation may now be accepting SSH and VNC connections on its Local Area Network where they may not have before.  For mobile Macs, that could include potentially hostile environments. To that end, here are some tips for hardening the workstations:
 - Limit access to the protocols to specific users. BlueSky will add itself to SSH. This is a good option if your users do not leverage the services.
