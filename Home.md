@@ -2,7 +2,7 @@ Welcome to the BlueSky wiki!
 
 **NOTE: SolarWinds does not provide technical support for this product.**
 
-(Initial instructions are here.)[https://github.com/logicnow/BlueSky/wiki/Getting-Started]
+[Initial instructions are here.](https://github.com/logicnow/BlueSky/wiki/Getting-Started)
 
 BlueSky establishes and maintains an SSH tunnel initiated by your client’s computer to a BlueSky server. That server is hosted by you.
 
