@@ -1,14 +1,15 @@
-You need to run this on each computer that you plan to use to initiate admin connections to BlueSky. When it opens click “This Mac” and follow the prompts.
+If you know the ssh commands you can execute them manually on your workstation, but on a Mac, we can leverage AppleScript applets to provide a cool experience of clicking links in the Web dashboard to initiate a connection.
 
-admin2
+Copy the Admin Tools folder from the git repo to a Mac of your choice.  This is one you will be using to remote control BlueSky clients.
 
-Please pick a gnarly long complex password to unlock your secure key. When you connect to BlueSky for the first time, you will be prompted to enter it again but you will also have the ability to save it in the Keychain from then on out.
+1. Open the applescript documents in Script Editor.
+2. Export the script as an Application (you can choose run-only if you want. Temporary Client should have the Stay Open box checked)
+3. Right-click on the saved Application to Show Package Contents
+4. Each Application needs the `blueskyadmin.pub` file from the server's `/usr/local/bin/client-files` copied to the Resources folder
+5. Admin Connect also needs the Info.plist file replaced with the copy in the Admin Tools folder.
+6. You can edit each applescript document to hard set your server's FQDN, but if you would rather not, you can create a text file named "server.txt" and put the FQDN in it, and save that in the Resources folder.  Here's an example shortcut: `echo 'yourserverfqdn' > /path/to/script/BlueSkyAdminConnect.app/Contents/Resources`
 
-admin3
-
-When it says you’re all set, you won’t need Admin Setup again unless you are concerned that maybe your key could be compromised. Setup will overwrite your copy with a new one.
-
-admin4
-
-You’ll also notice a button for iOS setup, but hold that thought for a moment. 🙂
-As of version 1.5 of BlueSky, you will receive an email from the system indicating that your new admin key is installed.  If you receive one of these emails and you have not done these steps, it means someone else did.  Please check into it and notify us (or emergency stop).
+The three apps are:
+- BlueSky Admin Setup - sets up the SSH keys so that computer can connect through the server
+- BlueSky Admin Connect - is opened by "bluesky://" URLs in the dashboard to initiate connections through the server to clients
+- Temporary App - if you need to connect to a Mac that does not have the client installed, send them this app and ask them to open it.  Not as convenient as some commercially available solutions but works in a pinch.
