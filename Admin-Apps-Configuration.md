@@ -10,6 +10,6 @@ Copy the Admin Tools folder from the git repo to a Mac of your choice.  This is 
 6. You can edit each applescript document to hard set your server's FQDN, but if you would rather not, you can create a text file named "server.txt" and put the FQDN in it, and save that in the Resources folder.  Here's an example shortcut: `echo 'yourserverfqdn' > /path/to/script/BlueSkyAdminConnect.app/Contents/Resources`
 
 The three apps are:
-- BlueSky Admin Setup - sets up the SSH keys so that computer can connect through the server
+- [BlueSky Admin Setup](https://github.com/logicnow/BlueSky/wiki/Admin-Setup) - sets up the SSH keys so that computer can connect through the server
 - BlueSky Admin Connect - is opened by "bluesky://" URLs in the dashboard to initiate connections through the server to clients
 - Temporary App - if you need to connect to a Mac that does not have the client installed, send them this app and ask them to open it.  Not as convenient as some commercially available solutions but works in a pinch.
