@@ -12,4 +12,4 @@ When it says you’re all set, you won’t need Admin Setup again unless you are
 
 You’ll also notice a button for Copy-Paste.  If you already have a public key you'd like to use, you can paste it in there to upload it.
 
-If you set up `emailHelper.sh` on the server, you will receive an email from the system indicating that your new admin key is installed.  If you receive one of these emails and you have not done these steps, it means someone else did.  Please check into it and maybe do an emergency stop.
+If you set up `emailHelper.sh` on the server, you will receive an email from the system indicating that your new admin key is installed.  If you receive one of these emails and you have not done these steps, it means someone else did.  Please check into it and maybe do an [emergency stop](https://github.com/logicnow/BlueSky/wiki/Emergency-Stop).
