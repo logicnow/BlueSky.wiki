@@ -6,8 +6,8 @@ In a nutshell:
 
 Our BlueSky servers were run on Ubuntu 16.04 server on DigitalOcean.  You may have success with the same distribution on other infrastructures.  You may be able to use other distributions or even macOS, but you will need to significantly edit the server-config.sh script.
 
-To install BlueSky server on a running Ubuntu instance, upload the whole Server folder from the git repo to /usr/local/bin.  Then run server-config.sh and it will take care of *most* of the rest.
+To install BlueSky server on a running Ubuntu instance, upload the whole Server folder from the git repo to `/usr/local/bin`.  Then run `server-config.sh` and it will take care of *most* of the rest.
 
-You still need to generate a CSR and/or install a verifiable SSL certificate in Apache by editing SSL paths in /etc/apache2/sites-enabled/default-ssl.conf. BlueSky will not connect to servers with self-signed or invalid certificates.
+You still need to generate a CSR and/or install a verifiable SSL certificate in Apache by editing SSL paths in `/etc/apache2/sites-enabled/default-ssl.conf`. BlueSky will not connect to servers with self-signed or invalid certificates.
 
-Also, you may want to configure /usr/local/bin/emailHelper.sh with your preferred SMTP setup so that the server can email you [notifications, alerts](https://github.com/logicnow/BlueSky/wiki/Notifications-and-Alerts), and Fail2ban alerts.
+Also, you may want to configure `/usr/local/bin/emailHelper.sh` with your preferred SMTP setup so that the server can email you [notifications, alerts](https://github.com/logicnow/BlueSky/wiki/Notifications-and-Alerts), and Fail2ban alerts.
