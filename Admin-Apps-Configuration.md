@@ -6,9 +6,9 @@ Copy the Admin Tools folder from the git repo to a Mac of your choice.  This is 
 2. Export the script as an Application (you can choose run-only if you want. Temporary Client should have the Stay Open box checked)
 3. Right-click on the saved Application to Show Package Contents
 4. Each Application needs the `blueskyadmin.pub` file from the server's `/usr/local/bin/BlueSky/Admin Tools` copied to the Resources folder
-5. Admin Connect also needs the Info.plist file replaced with the copy in the Admin Tools folder.
-6. You can edit each applescript document to hard set your server's FQDN, but if you would rather not, you can copy the text file named "server.txt" to the Resources folder.
-7. If you plan to use the Temporary app, you may want to have it display a welcome message.
+5. Copy the text file named `server.txt` to the Resources folder.  Optionally, you can edit each applescript document to hard set your server's FQDN
+6. Admin Connect also needs the Info.plist file replaced with the copy in the Admin Tools folder
+7. If you plan to use the Temporary app, you may want to have it display a welcome message
 
 The three apps are:
 - [BlueSky Admin Setup](https://github.com/logicnow/BlueSky/wiki/Admin-Setup) - sets up the SSH keys so that computer can connect through the server
