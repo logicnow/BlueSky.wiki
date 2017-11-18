@@ -7,7 +7,7 @@ Copy the Admin Tools folder from the git repo to a Mac of your choice.  This is 
 3. Right-click on the saved Application to Show Package Contents
 4. Each Application needs the `blueskyadmin.pub` file from the server's `/usr/local/bin/BlueSky/Admin Tools` copied to the Resources folder
 5. Admin Connect also needs the Info.plist file replaced with the copy in the Admin Tools folder.
-6. You can edit each applescript document to hard set your server's FQDN, but if you would rather not, you can create a text file named "server.txt" and put the FQDN in it, and save that in the Resources folder.  Here's an example shortcut: `echo 'yourserverfqdn' > /path/to/script/BlueSkyAdminConnect.app/Contents/Resources`
+6. You can edit each applescript document to hard set your server's FQDN, but if you would rather not, you can copy the text file named "server.txt" to the Resources folder.
 7. If you plan to use the Temporary app, you may want to have it display a welcome message.
 
 The three apps are:
