@@ -1,10 +1,9 @@
 To install:
 
-1. clone the Client folder of the git repo to a Mac in the folder `/var/bluesky`.
-2. rsync the contents of the server's `/usr/local/bin/client-files` on top of the Mac's `/var/bluesky`.
-3. run `sudo /var/bluesky/helper.sh` and it will take care of setting permissions and getting launchd in place.
+1. clone the server's `/usr/local/bin/BlueSky/Client` folder of the git repo to a Mac in the folder `/var/bluesky`.
+2. run `sudo /var/bluesky/helper.sh` and it will take care of setting permissions and getting launchd in place.
 
-Optionally you can package the files from the first two steps and then trigger `helper.sh` with a postinstall script.  This would allow for easy deployment with the method of your choice.
+Optionally you can package the files from the first steps and then trigger `helper.sh` with a postinstall script.  This would allow for easy deployment with the method of your choice.
 
 It installs:
 - BlueSky “bluesky” unprivileged user account – we create a service user account for the proposes of running BlueSky. It is password-less so no one can log in as this user.
