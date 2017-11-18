@@ -1,12 +1,17 @@
 In a nutshell:
-1. Build a BlueSky Server
-2. Generate new keys
-3. [Install clients](https://github.com/logicnow/BlueSky/wiki/Client-Install) on computers you want to remote control
-4. Set up [Admin Apps](https://github.com/logicnow/BlueSky/wiki/Admin-Apps-Configuration) on your computer (ones from which you perform control of clients)
+1. Build a BlueSky Server (see below)
+2. [Install clients](https://github.com/logicnow/BlueSky/wiki/Client-Install) on computers you want to remote control
+3. Set up [Admin Apps](https://github.com/logicnow/BlueSky/wiki/Admin-Apps-Configuration) on your computer (ones from which you perform control of clients)
 
 Our BlueSky servers were run on Ubuntu 16.04 server on DigitalOcean.  You may have success with the same distribution on other infrastructures.  You may be able to use other distributions or even macOS, but you will need to significantly edit the server-config.sh script.
 
-To install BlueSky server on a running Ubuntu instance, upload the whole Server folder from the git repo to `/usr/local/bin`.  Then run `server-config.sh` and it will take care of *most* of the rest.
+To install BlueSky server on a running Ubuntu instance, do this:
+- install git and ssh (if you haven't already `sudo apt-get -y install git ssh`
+- change to the /usr/local/bin directory `cd /usr/local/bin`
+- clone the repo `sudo git clone https://github.com/logicnow/BlueSky`
+- run BlueSky server-config `sudo /usr/local/bin/BlueSky/server/server-config.sh`
+
+That will take care of *most* of the rest.
 
 You still need to generate a CSR and/or install a verifiable SSL certificate in Apache by editing SSL paths in `/etc/apache2/sites-enabled/default-ssl.conf`. BlueSky will not connect to servers with self-signed or invalid certificates.
 
