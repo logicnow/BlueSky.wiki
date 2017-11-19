@@ -9,14 +9,14 @@ To install BlueSky server on a running Ubuntu instance, do this:
 - install git and ssh (if you haven't already `sudo apt-get -y install git ssh`
 - change to the /usr/local/bin directory `cd /usr/local/bin`
 - clone the repo `sudo git clone https://github.com/logicnow/BlueSky`
-- run BlueSky server-config `sudo /usr/local/bin/BlueSky/server/server-config.sh`
+- run BlueSky server-config `sudo /usr/local/bin/BlueSky/Server/server-config.sh`
 
 That will take care of *most* of the rest.
 
 You still need to generate a CSR and/or install a verifiable SSL certificate in Apache by editing SSL paths in `/etc/apache2/sites-enabled/default-ssl.conf`. BlueSky will not connect to servers with self-signed or invalid certificates.
 
-Also, you may want to configure `/usr/local/bin/BlueSky/server/emailHelper.sh` with your preferred SMTP setup so that the server can email you [notifications, alerts](https://github.com/logicnow/BlueSky/wiki/Notifications-and-Alerts), and Fail2ban alerts.
+Also, you may want to configure `/usr/local/bin/BlueSky/Server/emailHelper.sh` with your preferred SMTP setup so that the server can email you [notifications, alerts](https://github.com/logicnow/BlueSky/wiki/Notifications-and-Alerts), and Fail2ban alerts.
 
 ## Updates
 
-To ensure the server is up to date with the latest code, run `cd /usr/local/bin/BlueSky && sudo git pull` with some frequency.
+To ensure the server is up to date with the latest code, run `sudo /usr/local/bin/BlueSky/Server/update-from-git.sh` with some frequency.  Consider making it a cron job.
