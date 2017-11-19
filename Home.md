@@ -14,4 +14,4 @@ Apps are provided to connect you to remote Terminal (SSH), Screen Sharing (VNC),
 
 Since BlueSky from your client computers is an outgoing connection most SMB networks won’t block it. In enterprise environments, BlueSky can read the proxy configuration in system preferences and send the tunnel through a proxy server.
 
-BlueSky currently requires OS X 10.11 and higher.
+BlueSky Server should be Ubuntu 16.04 (other distributions may work). BlueSky Client currently requires OS X 10.11 and higher.
