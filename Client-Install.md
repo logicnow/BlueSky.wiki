@@ -1,3 +1,5 @@
+Currently, BlueSky Client requires OS X 10.11 and higher.
+
 To install:
 
 1. clone the server's `/usr/local/bin/BlueSky/Client` folder of the git repo to a Mac in the folder `/var/bluesky`.
