@@ -17,7 +17,7 @@ You still need to generate a CSR and/or install a verifiable SSL certificate in 
 
 Also, you may want to configure `/usr/local/bin/BlueSky/Server/emailHelper.sh` with your preferred SMTP setup so that the server can email you [notifications, alerts](https://github.com/logicnow/BlueSky/wiki/Notifications-and-Alerts), and Fail2ban alerts.
 
-Lastly, you should setup your ability to shell into the server with PKI and/or otherwise make sure you can drive the server.  Then edit `/etc/ssh/sshd_config` and change `#PasswordAuthentication yes` to `PasswordAuthentication no`
+Lastly, you should setup your ability to shell into the server with PKI and/or otherwise make sure you can drive the server.  Then edit `/etc/ssh/sshd_config` and change `#PasswordAuthentication yes` to `PasswordAuthentication no` (Note the lack of # on the revised line. You want to uncomment it.)
 
 ## Updates
 
