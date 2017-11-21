@@ -1,4 +1,4 @@
-BlueSky Client requires Mac OS X 10.6 and higher.  For best security, use 10.11 or higher.
+BlueSky Client requires Mac OS X 10.6 or higher.  For best security, use 10.11 or higher.
 
 To install:
 
