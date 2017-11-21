@@ -1,6 +1,6 @@
 If you know the ssh commands you can execute them manually on your workstation, but on a Mac, we can leverage AppleScript applets to provide a cool experience of clicking links in the Web dashboard to initiate a connection.
 
-Copy the Admin Tools folder from the git repo to a Mac of your choice.  This is one you will be using to remote control BlueSky clients.
+Copy the Admin Tools folder from the git repo to a Mac of your choice.  This is one you will be using to remote control BlueSky clients.  Admin Tools require OS X 10.11 or later.
 
 1. Open the applescript documents in Script Editor.
 2. Export the script as an Application (you can choose run-only if you want. Temporary Client should have the Stay Open box checked)
