@@ -2,7 +2,7 @@ Security on BlueSky starts with the protocol: SSH is a *really* good start.
 
 We've chosen what we feel offers the best combination of [SSH variables for security](https://github.com/logicnow/BlueSky/blob/f1c80dcffe501eeb2af27dc3952b23a21e413caf/Client/bluesky.sh#L288).  On OS X 10.10 and earlier, we had to make lesser choices for compatibility.  
 
-All client computers will still require a name and password local to that computer in order to connect and do anything of consequence.  That includes your connections. _You can make this easier with a standard admin user account and a public key installed in its homefolder, but BlueSky doesn't do that by default. That's an administrative decision._
+All client computers will still require a name and password local to that computer in order to connect and do anything of consequence.  That includes your connections. _You can make this easier with a standard admin user account and a public key installed in its homefolder, but BlueSky doesn't do that. That's up to you._
 
 On the server we have a number of SSH hardening techniques. (Console access protection is up to you.) Client keys are generated during install, encrypted using a certificate pair that’s created during server setup, and provided to the server via HTTPS (you will need a valid SSL certificate).
 
