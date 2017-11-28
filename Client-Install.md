@@ -16,7 +16,7 @@ Optionally you can package the files from the first steps and then trigger `help
 ## Updates: ##
 We will build an updater pkg and post it in Github (along with putting it into SolarWinds RMM's Mac patching) when ready.  That pkg will only have updated files that are not specific to your setup.  It cannot install a working client by itself.
 
-It installs:
+## What Gets Installed ##
 - BlueSky “bluesky” unprivileged user account – we create a service user account for the proposes of running BlueSky. It is password-less so no one can log in as this user.
 - `/var/bluesky` – this is where we put just about everything. It’s also the home folder for the BlueSky user account. The user account must own this folder.
 - `/Library/LaunchDaemons/com.solarwindsmsp.bluesky.plist` – this daemon starts BlueSky and checks to see that it is running and connected
