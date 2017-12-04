@@ -22,11 +22,11 @@ You go to BlueSky connect to a computer and Terminal shows this:
 **That sounds ominous!!**
  
 SSH does this as a security measure to validate when connecting to a computer that you’ve previously shelled into.
-If this is happening on every BlueSky connection to any of your computers, please contact us ASAP. It’s probably not anything malicious but might be a rare issue on your server.
+If this is happening on every BlueSky connection to any of your computers, it might be your server's keys. It’s probably not anything malicious but worth checking the keys in `/etc/ssh` on your server.
  
 Far more likely is this: again assuming you’re not seeing this with every BlueSky connection then it’s probably just:
  
-- a computer that got its OS X clean reinstalled 
+- a computer that got its OS clean reinstalled 
 - a BlueSky ID that used to be one computer but has been reassigned to a different computer
  
 If you can verify either of these then look at this line in the error:
