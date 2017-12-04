@@ -7,16 +7,16 @@ You go to BlueSky connect to a computer and Terminal shows this:
 `@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@`  
 `IT IS POSSIBLE THAT SOMEONE IS DOING SOMETHING NASTY!`  
 `Someone could be eavesdropping on you right now (man-in-the-middle attack)!`  
-`It is also possible that a host key has just been changed.`
-`The fingerprint for the RSA key sent by the remote host is`
-`18:b2:85:13:11:45:f6:63:22:ac:de:9f:c2.`
-`Please contact your system administrator.`
-`Add correct host key in /Users/serveradmin/.ssh/known_hosts to get rid of this message.`
-`Offending RSA key in /Users/serveradmin/.ssh/known_hosts:5`
-`Password authentication is disabled to avoid man-in-the-middle attacks.`
-`Keyboard-interactive authentication is disabled to avoid man-in-the-middle attacks.`
-`Port forwarding is disabled to avoid man-in-the-middle attacks.`
-`Permission denied (publickey,keyboard-interactive).`
+`It is also possible that a host key has just been changed.`  
+`The fingerprint for the RSA key sent by the remote host is`  
+`18:b2:85:13:11:45:f6:63:22:ac:de:9f:c2.`  
+`Please contact your system administrator.`  
+`Add correct host key in /Users/serveradmin/.ssh/known_hosts to get rid of this message.`  
+`Offending RSA key in /Users/serveradmin/.ssh/known_hosts:5`  
+`Password authentication is disabled to avoid man-in-the-middle attacks.`  
+`Keyboard-interactive authentication is disabled to avoid man-in-the-middle attacks.`  
+`Port forwarding is disabled to avoid man-in-the-middle attacks.`  
+`Permission denied (publickey,keyboard-interactive).`  
 `Killed by signal 1.`
 
 **That sounds ominous!!**
