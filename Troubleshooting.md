@@ -2,22 +2,22 @@
 
 You go to BlueSky connect to a computer and Terminal shows this:
 
-`@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
-@    WARNING: REMOTE HOST IDENTIFICATION HAS CHANGED!     @
-@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
-IT IS POSSIBLE THAT SOMEONE IS DOING SOMETHING NASTY!
-Someone could be eavesdropping on you right now (man-in-the-middle attack)!
-It is also possible that a host key has just been changed.
-The fingerprint for the RSA key sent by the remote host is
-18:b2:85:13:11:45:f6:63:22:ac:de:9f:c2.
-Please contact your system administrator.
-Add correct host key in /Users/serveradmin/.ssh/known_hosts to get rid of this message.
-Offending RSA key in /Users/serveradmin/.ssh/known_hosts:5
-Password authentication is disabled to avoid man-in-the-middle attacks.
-Keyboard-interactive authentication is disabled to avoid man-in-the-middle attacks.
-Port forwarding is disabled to avoid man-in-the-middle attacks.
-Permission denied (publickey,keyboard-interactive).
-Killed by signal 1.`
+`@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@`
+`@    WARNING: REMOTE HOST IDENTIFICATION HAS CHANGED!     @`
+`@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@`
+`IT IS POSSIBLE THAT SOMEONE IS DOING SOMETHING NASTY!`
+`Someone could be eavesdropping on you right now (man-in-the-middle attack)!`
+`It is also possible that a host key has just been changed.`
+`The fingerprint for the RSA key sent by the remote host is`
+`18:b2:85:13:11:45:f6:63:22:ac:de:9f:c2.`
+`Please contact your system administrator.`
+`Add correct host key in /Users/serveradmin/.ssh/known_hosts to get rid of this message.`
+`Offending RSA key in /Users/serveradmin/.ssh/known_hosts:5`
+`Password authentication is disabled to avoid man-in-the-middle attacks.`
+`Keyboard-interactive authentication is disabled to avoid man-in-the-middle attacks.`
+`Port forwarding is disabled to avoid man-in-the-middle attacks.`
+`Permission denied (publickey,keyboard-interactive).`
+`Killed by signal 1.`
 
 **That sounds ominous!!**
  
@@ -44,3 +44,7 @@ Sometimes the screen sharing daemon on Mac has some difficulties (or sometimes i
 Try this on the command line and then attempt the VNC connection again:
 
 `sudo /System/Library/CoreServices/RemoteManagement/ARDAgent.app/Contents/Resources/kickstart -configure -users -access -on -privs -all -allowAccessFor -allUsers -activate`
+
+## The website is showing all check-ins as UTC not my local time zone
+
+Log into your server and run `dpkg-reconfigure tzdata`  That will allow you to set the time zone properly.  Then reboot the server.  On next check-in, the time stamps will display in your local time zone.
