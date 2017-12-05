@@ -2,7 +2,7 @@ BlueSky Client requires Mac OS X 10.6 or higher.  For best security, use 10.11 o
 
 To install:
 
-1. clone the server's `/usr/local/bin/BlueSky/Client` folder of the git repo to a Mac in the folder `/var/bluesky`.
+1. clone the contents of the server's `/usr/local/bin/BlueSky/Client` folder to a Mac in the folder `/var/bluesky`. The server must be setup first or this will be missing components.
 2. run `sudo /var/bluesky/helper.sh` and it will take care of setting permissions and getting launchd in place.
 
 Optionally you can package the files from the first steps and then trigger `helper.sh` with a postinstall script.  This would allow for easy deployment with the method of your choice.  For example, this workflow would build you initial package:
