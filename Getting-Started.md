@@ -3,7 +3,7 @@ In a nutshell:
 2. [Install clients](https://github.com/logicnow/BlueSky/wiki/Client-Install) on computers you want to remote control
 3. Set up [Admin Apps](https://github.com/logicnow/BlueSky/wiki/Admin-Apps-Configuration) on your computer (ones from which you perform control of clients)
 
-Our BlueSky servers were run on Ubuntu 16.04 server on DigitalOcean.  You may have success with the same distribution on other infrastructures.  You may be able to use other distributions or even macOS, but you will need to significantly edit the server-config.sh script.
+Our BlueSky servers were run on [Ubuntu 16.04 server on DigitalOcean](https://www.digitalocean.com/products/linux-distribution/ubuntu/).  You may have success with the same distribution on other infrastructures.  You may be able to use other distributions or even macOS, but you will need to significantly edit the server-config.sh script.
 
 To install BlueSky server on a running Ubuntu instance, do this:
 - install git and ssh (if you haven't already `sudo apt-get -y install git ssh`
