@@ -13,7 +13,7 @@ To install BlueSky server on a running Ubuntu instance, do this:
 
 That will take care of *most* of the rest.
 
-You still need to generate a CSR and/or install a verifiable SSL certificate in Apache by editing SSL paths in `/etc/apache2/sites-enabled/default-ssl.conf`. BlueSky will not connect to servers with self-signed or invalid certificates.
+You still need to generate a CSR and/or install a verifiable SSL certificate in Apache by editing SSL paths in `/etc/apache2/sites-enabled/default-ssl.conf`. BlueSky will not connect to servers with self-signed or invalid certificates. People have reported success with Let's Encrypt and Certbot. Instructions here: [https://certbot.eff.org/#ubuntuxenial-apache](https://certbot.eff.org/#ubuntuxenial-apache)
 
 Also, you may want to configure `/usr/local/bin/BlueSky/Server/emailHelper.sh` with your preferred SMTP setup so that the server can email you [notifications, alerts](https://github.com/logicnow/BlueSky/wiki/Notifications-and-Alerts), and Fail2ban alerts.
 
