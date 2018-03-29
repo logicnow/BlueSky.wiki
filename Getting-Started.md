@@ -1,5 +1,5 @@
 In a nutshell:
-1. Build a BlueSky Server (see below)
+1. Build a BlueSky Server (see below, or use [Docker](https://github.com/logicnow/BlueSky/blob/master/docker/README.md))
 2. [Install clients](https://github.com/logicnow/BlueSky/wiki/Client-Install) on computers you want to remote control
 3. Set up [Admin Apps](https://github.com/logicnow/BlueSky/wiki/Admin-Apps-Configuration) on your computer (ones from which you perform control of clients)
 
