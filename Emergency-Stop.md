@@ -8,4 +8,6 @@ When an employee gives notice (or is about to be fired), you know the terminatio
 
 Optionally you can (should) also roll the blueskyadmin keys. This will require updating the blueskyadmin.pub file in the Admin Setup applet as it will render existing copies useless (in case your rogue employee has copies). Your existing admin keys continue to work so no need to re-register your computers.
 
+You can do this on the server by running `/usr/local/bin/BlueSky/Server/client-config.sh --admin`
+
 In both scenarios, client computers remain connected and unaffected. If you want to generate new keys for a new client installer too (bearing in mind it is low risk for a rogue employee to have that - it doesn’t get them anywhere) you can regenerate the client keys and build a new installer with it.
